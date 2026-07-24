@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Kaleb</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 50px 20px;
+        }
+
+        .about-container {
+            background: white;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #25D366;
+            display: inline-block;
+            margin-bottom: 20px;
+            padding-bottom: 5px;
+        }
+
+        p {
+            color: #555;
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .skills-header {
+            margin-top: 30px;
+            font-weight: bold;
+            color: #333;
+            font-size: 1.1rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+            justify-content: center;
+        }
+
+        .tag {
+            background: #e1f5fe;
+            color: #039be5;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        .nav-buttons {
+            margin-top: 40px;
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+
+        .btn-home {
+            border: 2px solid #2c3e50;
+            color: #2c3e50;
+            background: transparent;
+        }
+
+        .btn-main {
+            background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+            color: white;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .btn-home:hover {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .btn-main:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="about-container">
+        <h1>About Me</h1>
+
+        <p>
+            Hi, I'm <strong>Kaleb</strong>. I am a driven individual based in Ethiopia,
+            focused on creating impactful solutions and connecting with like-minded
+            professionals. I believe in continuous learning and the power of technology
+            to bridge gaps.
+        </p>
+
+        <div class="skills-header">Skills & Interests</div>
+
+        <div class="tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Databases</span>
+            <span class="tag">Cybersecurity</span>
+            <span class="tag">Web Development</span>
+        </div>
+
+        <div class="nav-buttons">
+            <a href="/home" class="btn btn-home">Home</a>
+            <a href="/" class="btn btn-main" id="mainBtn">Main Page</a>
+        </div>
+    </div>
+
+    <script>
+        // Optional JS interaction
+        document.getElementById("mainBtn").addEventListener("click", () => {
+            console.log("Main Page button clicked from About page");
+        });
+    </script>
+
+</body>
+</html>

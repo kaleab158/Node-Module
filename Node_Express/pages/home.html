@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kaleb | Home</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #ffffff;
+            color: #333;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero {
+            padding: 40px;
+            max-width: 700px;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: #2c3e50;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 35px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .btn-secondary {
+            border: 2px solid #2c3e50;
+            color: #2c3e50;
+            background: transparent;
+        }
+
+        .btn-main {
+            background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+            color: white;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .btn-primary:hover {
+            background-color: #34495e;
+        }
+
+        .btn-secondary:hover {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .btn-main:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Welcome. I'm Kaleb.</h1>
+        <p>Building solutions and creating connections.</p>
+
+        <div class="nav-links">
+            <a href="/about" class="btn btn-primary">Learn About Me</a>
+           
+            <a href="/" class="btn btn-main" id="mainBtn">Main Page</a>
+        </div>
+    </div>
+
+    <script>
+        // Optional JS interaction
+        document.getElementById("mainBtn").addEventListener("click", () => {
+            console.log("Main Page button clicked");
+        });
+    </script>
+
+</body>
+</html>

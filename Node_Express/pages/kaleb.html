@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Kaleb</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .contact-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 360px;
+            width: 100%;
+        }
+
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 0.4rem;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 1.8rem;
+        }
+
+        .phone-btn {
+            display: inline-block;
+            background-color: #25D366;
+            color: white;
+            text-decoration: none;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-weight: bold;
+            transition: all 0.25s ease;
+            margin-bottom: 25px;
+        }
+
+        .phone-btn:hover {
+            transform: scale(1.07);
+            background-color: #128C7E;
+        }
+
+        .nav-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 12px 26px;
+            border-radius: 8px;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .btn-home {
+            border: 2px solid #2c3e50;
+            color: #2c3e50;
+            background: transparent;
+        }
+
+        .btn-main {
+            background: linear-gradient(135deg, #3a7bd5, #00d2ff);
+            color: white;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .btn-home:hover {
+            background-color: #2c3e50;
+            color: white;
+        }
+
+        .btn-main:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-card">
+        <h1>Kaleb</h1>
+        <p>Feel free to reach out!</p>
+
+        <a href="tel:+251943804967" class="phone-btn">
+            📞 +251 943 804 967
+        </a>
+
+        <div class="nav-buttons">
+            <a href="/home" class="btn btn-home">Home</a>
+            <a href="/" class="btn btn-main" id="mainBtn">Main Page</a>
+        </div>
+    </div>
+
+    <script>
+        // Optional JS interaction
+        document.getElementById("mainBtn").addEventListener("click", () => {
+            console.log("Main Page button clicked from Contact page");
+        });
+    </script>
+
+</body>
+</html>
